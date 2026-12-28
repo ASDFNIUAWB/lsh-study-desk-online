@@ -5,7 +5,7 @@
 
 ## 在线入口
 
-- 首页（推荐先打开）：[`开始学习.html`](开始学习.html)
+- 首页（Pages 根入口 / 推荐先打开）：[`index.html`](index.html)（与 [`开始学习.html`](开始学习.html) 同内容）
 - 官方视频链接目录（81 节）：[`videos.html`](videos.html)
 - 官方链接清单（CSV）：[`官方课程链接清单.csv`](官方课程链接清单.csv)
 - 原学习台首页：[`site/index.html`](site/index.html) · 进阶背诵：[`site/advanced.html`](site/advanced.html)

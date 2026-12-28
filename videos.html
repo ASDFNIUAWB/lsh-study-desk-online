@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课程库官方在线视频链接（81节） · lsh-study-desk</title>
+<style>
+:root{--bg:#0a0e12;--panel:#111820;--panel2:#0d141b;--line:#26323f;--text:#e5ebf3;--muted:#93a1b3;--orange:#ff8a3d;--teal:#5fd6c8}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:26px 0 24px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 10% 0,#172433 0,transparent 46%),radial-gradient(circle at 86% 8%,rgba(255,138,61,.10) 0,transparent 38%)}
+.kicker{color:var(--orange);font-size:13px;letter-spacing:.14em;font-weight:700}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:16px;margin:0;max-width:850px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:122px}
+.stat b{display:block;color:var(--teal);font-size:18px} .stat span{font-size:12px;color:var(--muted)}
+.toplinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;border:1px solid var(--line);padding:8px 14px;border-radius:9px;font-size:14px;font-weight:700;background:var(--panel)} .btn.p{background:var(--orange);color:#1c1006;border-color:var(--orange)}
+.note{background:var(--panel);border-left:3px solid var(--orange);padding:12px 16px;border-radius:0 10px 10px 0;color:var(--muted);font-size:13.5px;margin:16px 0 0}
+.main{padding:22px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;background:rgba(10,14,18,.96);padding:10px 0;z-index:5;border-bottom:1px solid var(--line)}
+#q{flex:1 1 260px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px 12px;font:inherit;outline:none} #q:focus{border-color:var(--teal)}
+.tools button{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:12.5px;cursor:pointer} .tools button:hover{color:var(--teal);border-color:var(--teal)}
+#count{color:var(--muted);font-size:12.5px;margin-left:auto;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:14px 0 2px}
+.chips a{border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12px;background:var(--panel);color:var(--muted)} .chips a:hover{border-color:var(--teal);color:var(--teal)} .chips a span{color:var(--orange);font-weight:700}
+.course{border:1px solid var(--line);border-radius:13px;background:var(--panel2);margin:13px 0;overflow:hidden}
+.course[hidden]{display:none}
+.course summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:13px 16px;background:var(--panel)}
+.course summary::-webkit-details-marker{display:none}
+.corder{color:var(--orange);font-weight:800;font-size:12px;letter-spacing:.05em}
+.ctitle{font-weight:800;font-size:16px;line-height:1.4}
+.cmeta{color:var(--teal);font-size:12px}
+.cnote{color:var(--muted);font-size:11.5px} .chev{margin-left:auto;color:var(--muted);font-size:18px;transition:transform .2s} details[open] .chev{transform:rotate(180deg)}
+.cbody{padding:4px 16px 18px}
+.src{color:var(--muted);font-size:12px;border-bottom:1px dashed var(--line);padding:10px 0} .src a{color:var(--teal);border-bottom:1px dotted rgba(95,214,200,.45)}
+.lessons{padding-top:4px}
+.lesson{padding:16px 0 4px;border-bottom:1px solid var(--line)} .lesson:last-child{border-bottom:0}
+.lhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:8px}
+.lno{color:var(--orange);font-size:12px;font-weight:800;font-family:Consolas,monospace} h3{font-size:16.5px;line-height:1.45;margin:0}
+.badge{color:var(--muted);font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid #2d3a49;border-radius:10px}
+.file{color:var(--muted);font-size:12px;margin:8px 0 0;word-break:break-all} .file a{color:var(--teal);border-bottom:1px dashed rgba(95,214,200,.4)}
+code{font-family:Consolas,monospace;color:#cbd5e1;background:#151e28;padding:1px 4px;border-radius:4px;font-size:.92em}
+footer{padding:25px 0 46px;color:var(--muted);font-size:12.5px}
+@media(max-width:620px){.wrap{padding:0 14px}.cbody{padding:2px 12px 14px}.course summary{padding:11px 12px}.ctitle{font-size:15px;flex-basis:70%}.cmeta{font-size:11px}h3{font-size:15px}}
+
+.extvideo{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#13202c,#0f1821);border:1px solid #2d3a49;border-radius:12px;padding:18px;margin:8px 0 4px}
+.exticon{flex:0 0 54px;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,138,61,.16);color:var(--orange);font-size:22px;border:1px solid rgba(255,138,61,.45)}
+.extbody{min-width:0}.exttitle{font-weight:800;font-size:16px;color:var(--text)}.extmeta{font-size:12px;color:var(--muted);margin:3px 0 6px}.extbody p{margin:0 0 10px;color:var(--muted);font-size:13px}
+.extbtn{display:inline-block;background:var(--orange);color:#1c1006;font-weight:800;border-radius:9px;padding:8px 14px;font-size:13.5px}.extbtn:hover{filter:brightness(1.08)}
+@media(max-width:520px){.extvideo{gap:10px;padding:14px}.exticon{flex-basis:42px;width:42px;height:42px;font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">OFFICIAL VIDEO LINKS · 81 LESSONS</div>
+  <h1>课程库 · 官方在线视频链接</h1>
+  <p class="lead">把学习站「课程库」里能播到的 81 节课整理成官方在线链接：9 个系列课 + 3 个单节视频，约 6 小时 11 分。本页不存放视频源文件，点击每讲的「前往官方原页观看」会跳转到抖音电商学习中心；可能需要登录，能否观看以官方页面为准。</p>
+  <div class="stats">
+    <div class="stat"><b>81 节</b><span>视频课时</span></div>
+    <div class="stat"><b>约 6 小时 11 分</b><span>总时长</span></div>
+    <div class="stat"><b>0 个 MP4</b><span>本仓库只存官方链接</span></div>
+    <div class="stat"><b>12 个入口</b><span>9 系列 + 3 单节 · 10 个文件夹</span></div>
+  </div>
+  <div class="toplinks"><a class="btn p" href="开始学习.html">← 返回首页</a><a class="btn" href="site/advanced.html">进阶背诵</a><a class="btn" href="site/courses.html">原站课程库</a><a class="btn" href="先读我.md">先读我</a></div>
+  <div class="note">说明：本页是「官方在线链接目录」，不含本地视频源文件。课程库还有 3 个系列只有图文、没有视频，未包含在本目录：直播运营篇·提升直播时长与效果；优质素材标准·千川素材（2节）；中小商家千川投放提效案例合集。另有 28 个图文课时未收录。课程内容与视频版权归抖音电商学习中心及原机构所有；本页仅整理公开来源链接与个人学习索引，仅供个人学习，请勿二次传播或商用。</div>
+</div></header>
+<main class="wrap main">
+  <div class="tools"><input id="q" type="search" placeholder="搜索课程 / 课时标题，例如：复盘、千川、体验分" aria-label="搜索课程或课时"><button id="openall">展开全部</button><button id="closeall">收起全部</button><span id="count">共 81 节</span></div>
+  <div class="chips"><a href="#course-01">01 · 直播运营进阶课·数据诊断优化攻略 <span>6</span></a><a href="#course-02">02 · 发布商品篇·如何发布商品 <span>1</span></a><a href="#course-03">03 · 体验分系列课（9节） <span>9</span></a><a href="#course-04">04 · 新商冷启篇·如何让更多商品实现动销 <span>1</span></a><a href="#course-05">05 · 新商冷启篇·如何在商机中心发布商品 <span>1</span></a><a href="#course-06">06 · 商品优化篇·入选猜你喜欢 <span>1</span></a><a href="#course-07">07 · 直播运营入门必修课（6节） <span>28</span></a><a href="#course-08">08 · 手把手玩转巨量千川（7节） <span>17</span></a><a href="#course-09">09 · 巨量千川投放攻略（4节） <span>14</span></a><a href="#course-10">10 · 单节视频 <span>3</span></a></div>
+  <details class="course" id="course-01" data-title="直播运营进阶课·数据诊断优化攻略" open>
+  <summary>
+    <span class="corder">01</span>
+    <span class="ctitle">直播运营进阶课·数据诊断优化攻略</span>
+    <span class="cmeta">6 节 · 1 小时 0 分 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列全部为视频</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="直播流量认知提升 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">01</span><h3>直播流量认知提升</h3><span class="badge">9分钟 · 1080p · 18.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">9分钟 · 1080p · 18.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLFAS" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播流量考核指标拆解 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">02</span><h3>直播流量考核指标拆解</h3><span class="badge">7分钟 · 1080p · 13.4 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">7分钟 · 1080p · 13.4 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLL2v" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="理解直播运营的本质 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">03</span><h3>理解直播运营的本质</h3><span class="badge">11分钟 · 1080p · 25.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">11分钟 · 1080p · 25.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLQuQ" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播关键指标“五维四率”深度解析 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">04</span><h3>直播关键指标“五维四率”深度解析</h3><span class="badge">11分钟 · 1080p · 23.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">11分钟 · 1080p · 23.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLVmt" target="_blank" rel="noopener">前往官方原页观看第04讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播复盘优化攻略 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">05</span><h3>直播复盘优化攻略</h3><span class="badge">11分钟 · 1080p · 22.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">11分钟 · 1080p · 22.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLaeN" target="_blank" rel="noopener">前往官方原页观看第05讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播大场策划攻略 直播运营进阶课·数据诊断优化攻略">
+      <div class="lhead"><span class="lno">06</span><h3>直播大场策划攻略</h3><span class="badge">11分钟 · 1080p · 26.4 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">11分钟 · 1080p · 26.4 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRy5tAmL5RU/cJRy5tAmL5RUlJRy5tAmLfWr" target="_blank" rel="noopener">前往官方原页观看第06讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-02" data-title="发布商品篇·如何发布商品">
+  <summary>
+    <span class="corder">02</span>
+    <span class="ctitle">发布商品篇·如何发布商品</span>
+    <span class="cmeta">1 节 · 4 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列 3 项，其中 2 篇图文未下载</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJXhsNYb31m8" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="📕精品小课｜完成商品发布 发布商品篇·如何发布商品">
+      <div class="lhead"><span class="lno">01</span><h3>📕精品小课｜完成商品发布</h3><span class="badge">4分钟 · 1080p · 39.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 39.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJXhsNYb31m8/cJXhsNYb31m8lJYLzawBnufM" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-03" data-title="体验分系列课（9节）">
+  <summary>
+    <span class="corder">03</span>
+    <span class="ctitle">体验分系列课（9节）</span>
+    <span class="cmeta">9 节 · 25 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列全部为视频</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="体验分8大高频问题全面解析，你想要的答案这里都有！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">01</span><h3>体验分8大高频问题全面解析，你想要的答案这里都有！</h3><span class="badge">3分钟 · 1080p · 27.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 27.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJb9q8QkhPEe" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="别把体验分当摆设，它才是店铺必拿的“经营通行证！” 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">02</span><h3>别把体验分当摆设，它才是店铺必拿的“经营通行证！”</h3><span class="badge">2分钟 · 1080p · 29.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 29.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJb9q8QkhYyc" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="体验分“差行为”扣分新规指南！一个视频教你避雷！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">03</span><h3>体验分“差行为”扣分新规指南！一个视频教你避雷！</h3><span class="badge">4分钟 · 1080p · 56.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 56.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJb9q8Qkhiia" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="商品综合评分官方提升策略大公开！做好这三点，想不升都难！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">04</span><h3>商品综合评分官方提升策略大公开！做好这三点，想不升都难！</h3><span class="badge">2分钟 · 1080p · 24.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 24.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJb9q8QkhtTY" target="_blank" rel="noopener">前往官方原页观看第04讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="3招实战轻松降低商品品质退货率，提升店铺体验分！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">05</span><h3>3招实战轻松降低商品品质退货率，提升店铺体验分！</h3><span class="badge">2分钟 · 1080p · 28.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 28.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJb9q8Qki4CW" target="_blank" rel="noopener">前往官方原页观看第05讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="运单配送时效达成率通关秘籍！！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">06</span><h3>运单配送时效达成率通关秘籍！！</h3><span class="badge">3分钟 · 1080p · 50.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 50.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJcQ5pzG1ueg" target="_blank" rel="noopener">前往官方原页观看第06讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="优化发货物流品退率的三大举措，体验分提升的官方秘笈！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">07</span><h3>优化发货物流品退率的三大举措，体验分提升的官方秘笈！</h3><span class="badge">3分钟 · 1080p · 98.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 98.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJcQ5pzG25Pe" target="_blank" rel="noopener">前往官方原页观看第07讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="体验分售后处理时长达成率提升技巧！告别客户催单烦恼！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">08</span><h3>体验分售后处理时长达成率提升技巧！告别客户催单烦恼！</h3><span class="badge">4分钟 · 1080p · 84.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 84.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJcQ5pzG2F8c" target="_blank" rel="noopener">前往官方原页观看第08讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="别让飞鸽平均响应时长拖垮评分！体验分提升的关键指标！ 体验分系列课（9节）">
+      <div class="lhead"><span class="lno">09</span><h3>别让飞鸽平均响应时长拖垮评分！体验分提升的关键指标！</h3><span class="badge">3分钟 · 1080p · 36.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 36.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJb9q8TEAckr/cJb9q8TEAckrlJcQ5pzG2Qsa" target="_blank" rel="noopener">前往官方原页观看第09讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-04" data-title="新商冷启篇·如何让更多商品实现动销">
+  <summary>
+    <span class="corder">04</span>
+    <span class="ctitle">新商冷启篇·如何让更多商品实现动销</span>
+    <span class="cmeta">1 节 · 2 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列 3 项，其中 2 篇图文未下载</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJXkSAvLaXtJ" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="📕精品小课｜让更多商品实现动销 新商冷启篇·如何让更多商品实现动销">
+      <div class="lhead"><span class="lno">01</span><h3>📕精品小课｜让更多商品实现动销</h3><span class="badge">2分钟 · 1080p · 19.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 19.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJXkSAvLaXtJ/cJXkSAvLaXtJlJYLzJQbJzw1" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-05" data-title="新商冷启篇·如何在商机中心发布商品">
+  <summary>
+    <span class="corder">05</span>
+    <span class="ctitle">新商冷启篇·如何在商机中心发布商品</span>
+    <span class="cmeta">1 节 · 2 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列 3 项，其中 2 篇图文未下载</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJXhsGWHWoYT" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="📕精品小课｜商机中心发布商品 新商冷启篇·如何在商机中心发布商品">
+      <div class="lhead"><span class="lno">01</span><h3>📕精品小课｜商机中心发布商品</h3><span class="badge">2分钟 · 1080p · 19.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 19.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJXhsGWHWoYT/cJXhsGWHWoYTlJYLzawBoAGo" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-06" data-title="商品优化篇·入选猜你喜欢">
+  <summary>
+    <span class="corder">06</span>
+    <span class="ctitle">商品优化篇·入选猜你喜欢</span>
+    <span class="cmeta">1 节 · 3 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列 3 项，其中 2 篇图文未下载</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJWYT44FSvnf" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="📕精品小课｜如何让商品入选猜你喜欢 商品优化篇·入选猜你喜欢">
+      <div class="lhead"><span class="lno">01</span><h3>📕精品小课｜如何让商品入选猜你喜欢</h3><span class="badge">3分钟 · 1080p · 30.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 30.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJWYT44FSvnf/cJWYT44FSvnflJWYR2KfFG5G" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-07" data-title="直播运营入门必修课（6节）">
+  <summary>
+    <span class="corder">07</span>
+    <span class="ctitle">直播运营入门必修课（6节）</span>
+    <span class="cmeta">28 节 · 1 小时 29 分 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列全部为视频</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="直播入门课程章节总览 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">01</span><h3>直播入门课程章节总览</h3><span class="badge">1分钟 · 1080p · 3.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 3.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRD1MTmJhfh" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="新商家开播享流量扶持！ 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">02</span><h3>新商家开播享流量扶持！</h3><span class="badge">1分钟 · 1080p · 2.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 2.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRD1MTmJnYB" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="新商家开播成功案例解析 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">03</span><h3>新商家开播成功案例解析</h3><span class="badge">4分钟 · 1080p · 10.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 10.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRD1MTmJsQf" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="【必看】如何开启直播带货权限 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">04</span><h3>【必看】如何开启直播带货权限</h3><span class="badge">1分钟 · 1080p · 2.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 2.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCKc1g" target="_blank" rel="noopener">前往官方原页观看第04讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播基础筹备工作概览 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">05</span><h3>直播基础筹备工作概览</h3><span class="badge">1分钟 · 1080p · 1.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 1.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCKmke" target="_blank" rel="noopener">前往官方原页观看第05讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="基础直播团队配置介绍 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">06</span><h3>基础直播团队配置介绍</h3><span class="badge">5分钟 · 1080p · 10.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 10.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCKrd8" target="_blank" rel="noopener">前往官方原页观看第06讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="主播的选择标准 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">07</span><h3>主播的选择标准</h3><span class="badge">5分钟 · 1080p · 8.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 8.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCKwVc" target="_blank" rel="noopener">前往官方原页观看第07讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="手机开播及灯光布置指南 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">08</span><h3>手机开播及灯光布置指南</h3><span class="badge">2分钟 · 1080p · 4.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 4.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRKQTCtGpzW" target="_blank" rel="noopener">前往官方原页观看第08讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="开播前的必备动作 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">09</span><h3>开播前的必备动作</h3><span class="badge">2分钟 · 1080p · 4.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 4.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRKQTCtGurz" target="_blank" rel="noopener">前往官方原页观看第09讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="优质直播间的标准 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">10</span><h3>优质直播间的标准</h3><span class="badge">2分钟 · 1080p · 4.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 4.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCL7Ea" target="_blank" rel="noopener">前往官方原页观看第10讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何选择合适的开播时间 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">11</span><h3>如何选择合适的开播时间</h3><span class="badge">2分钟 · 1080p · 3.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 3.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLC74" target="_blank" rel="noopener">前往官方原页观看第11讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何设计直播脚本 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">12</span><h3>如何设计直播脚本</h3><span class="badge">3分钟 · 1080p · 5.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 5.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLGyY" target="_blank" rel="noopener">前往官方原页观看第12讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何进行直播和短视频联动 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">13</span><h3>如何进行直播和短视频联动</h3><span class="badge">5分钟 · 1080p · 14.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 14.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLMr2" target="_blank" rel="noopener">前往官方原页观看第13讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播引流短视频的发布技巧 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">14</span><h3>直播引流短视频的发布技巧</h3><span class="badge">3分钟 · 1080p · 7.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 7.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLSiW" target="_blank" rel="noopener">前往官方原页观看第14讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何让用户“看得到”你的直播 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">15</span><h3>如何让用户“看得到”你的直播</h3><span class="badge">5分钟 · 1080p · 12.4 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 12.4 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLcTU" target="_blank" rel="noopener">前往官方原页观看第15讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何让用户“看得懂”你的直播 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">16</span><h3>如何让用户“看得懂”你的直播</h3><span class="badge">3分钟 · 1080p · 7.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 7.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLhKx" target="_blank" rel="noopener">前往官方原页观看第16讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何让用户“听得懂”你的直播 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">17</span><h3>如何让用户“听得懂”你的直播</h3><span class="badge">4分钟 · 1080p · 7.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 7.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLnCS" target="_blank" rel="noopener">前往官方原页观看第17讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="场景代入的优秀案例解析 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">18</span><h3>场景代入的优秀案例解析</h3><span class="badge">4分钟 · 1080p · 17.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 17.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLs4v" target="_blank" rel="noopener">前往官方原页观看第18讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播话术结构案例解析 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">19</span><h3>直播话术结构案例解析</h3><span class="badge">5分钟 · 1080p · 22.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 22.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCLwwQ" target="_blank" rel="noopener">前往官方原页观看第19讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="快速整理直播话术的技巧 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">20</span><h3>快速整理直播话术的技巧</h3><span class="badge">3分钟 · 1080p · 7.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 7.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCM2ot" target="_blank" rel="noopener">前往官方原页观看第20讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播间商品的分类 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">21</span><h3>直播间商品的分类</h3><span class="badge">8分钟 · 1080p · 16.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 1080p · 16.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRJWDqCMCYr" target="_blank" rel="noopener">前往官方原页观看第21讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播间选品技巧 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">22</span><h3>直播间选品技巧</h3><span class="badge">3分钟 · 1080p · 6.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 6.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRKQTCtGaP4" target="_blank" rel="noopener">前往官方原页观看第22讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播间排品过款技巧 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">23</span><h3>直播间排品过款技巧</h3><span class="badge">8分钟 · 1080p · 28.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 1080p · 28.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRKQTCtGfFY" target="_blank" rel="noopener">前往官方原页观看第23讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="不同阶段的直播策略解析 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">24</span><h3>不同阶段的直播策略解析</h3><span class="badge">1分钟 · 1080p · 2.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 2.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRKQTCtGk82" target="_blank" rel="noopener">前往官方原页观看第24讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播基础复盘概述 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">25</span><h3>直播基础复盘概述</h3><span class="badge">1分钟 · 1080p · 1.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 1.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRn1a26c41J" target="_blank" rel="noopener">前往官方原页观看第25讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播复盘中的“五维四率”数据 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">26</span><h3>直播复盘中的“五维四率”数据</h3><span class="badge">3分钟 · 1080p · 6.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 6.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRn1a26c8sn" target="_blank" rel="noopener">前往官方原页观看第26讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播复盘数据查看路径 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">27</span><h3>直播复盘数据查看路径</h3><span class="badge">1分钟 · 1080p · 2.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">1分钟 · 1080p · 2.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRn1a26cDkG" target="_blank" rel="noopener">前往官方原页观看第27讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="直播诊断全流程 直播运营入门必修课（6节）">
+      <div class="lhead"><span class="lno">28</span><h3>直播诊断全流程</h3><span class="badge">4分钟 · 1080p · 7.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 7.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRGFPQRKb6E/cJRGFPQRKb6ElJRn1a26cJck" target="_blank" rel="noopener">前往官方原页观看第28讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-08" data-title="手把手玩转巨量千川（7节）">
+  <summary>
+    <span class="corder">08</span>
+    <span class="ctitle">手把手玩转巨量千川（7节）</span>
+    <span class="cmeta">17 节 · 1 小时 33 分 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列 20 项，其中 3 篇图文未下载</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="巨量千川如何助力电商生意？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">01</span><h3>巨量千川如何助力电商生意？</h3><span class="badge">5分钟 · 1080p · 12.4 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 12.4 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mHMs" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川手机端和电脑端投放介绍 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">02</span><h3>千川手机端和电脑端投放介绍</h3><span class="badge">5分钟 · 1080p · 10.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 10.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mNEM" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川可以给哪些载体做投放？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">03</span><h3>千川可以给哪些载体做投放？</h3><span class="badge">6分钟 · 1080p · 15.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">6分钟 · 1080p · 15.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mT6q" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川有哪些常用功能？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">04</span><h3>千川有哪些常用功能？</h3><span class="badge">6分钟 · 1080p · 13.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">6分钟 · 1080p · 13.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mXyK" target="_blank" rel="noopener">前往官方原页观看第04讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="谣言1：投放影响现有生意？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">05</span><h3>谣言1：投放影响现有生意？</h3><span class="badge">5分钟 · 1080p · 12.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 12.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mhiH" target="_blank" rel="noopener">前往官方原页观看第05讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="谣言2：投放亏钱没效果？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">06</span><h3>谣言2：投放亏钱没效果？</h3><span class="badge">3分钟 · 1080p · 6.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 6.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5mnam" target="_blank" rel="noopener">前往官方原页观看第06讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="谣言3：千川投放很复杂？ 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">07</span><h3>谣言3：千川投放很复杂？</h3><span class="badge">2分钟 · 1080p · 5.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 5.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5msTF" target="_blank" rel="noopener">前往官方原页观看第07讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="商家投放前的基础准备 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">08</span><h3>商家投放前的基础准备</h3><span class="badge">4分钟 · 1080p · 10.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 10.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5n3CD" target="_blank" rel="noopener">前往官方原页观看第08讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="小店随心推全域投放流程 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">09</span><h3>小店随心推全域投放流程</h3><span class="badge">4分钟 · 1080p · 9.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 9.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5n84h" target="_blank" rel="noopener">前往官方原页观看第09讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川全域推商品投放流程 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">10</span><h3>巨量千川全域推商品投放流程</h3><span class="badge">8分钟 · 1080p · 17.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 1080p · 17.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5nCwB" target="_blank" rel="noopener">前往官方原页观看第10讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川全域推直播投放流程 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">11</span><h3>巨量千川全域推直播投放流程</h3><span class="badge">5分钟 · 1080p · 12.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 12.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5nHof" target="_blank" rel="noopener">前往官方原页观看第11讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="ai助力素材生产&quot;好又多&quot; 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">12</span><h3>AI助力素材生产&quot;好又多&quot;</h3><span class="badge">7分钟 · 1080p · 16.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">7分钟 · 1080p · 16.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5nTYd" target="_blank" rel="noopener">前往官方原页观看第12讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="ai助力素材一键过审 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">13</span><h3>AI助力素材一键过审</h3><span class="badge">4分钟 · 1080p · 8.4 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 8.4 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5nYR7" target="_blank" rel="noopener">前往官方原页观看第13讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川ai助手智投星介绍 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">14</span><h3>千川AI助手智投星介绍</h3><span class="badge">5分钟 · 1080p · 11.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 11.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfhgDd5ndHb" target="_blank" rel="noopener">前往官方原页观看第14讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川不起量关键原因和提升技巧 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">15</span><h3>千川不起量关键原因和提升技巧</h3><span class="badge">7分钟 · 1080p · 16.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">7分钟 · 1080p · 16.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfoEVynhLNV" target="_blank" rel="noopener">前往官方原页观看第15讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川常见不起量场景和解决思路 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">16</span><h3>千川常见不起量场景和解决思路</h3><span class="badge">6分钟 · 1080p · 13.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">6分钟 · 1080p · 13.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfoEVynhREy" target="_blank" rel="noopener">前往官方原页观看第16讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="千川投放回报率提升技巧 手把手玩转巨量千川（7节）">
+      <div class="lhead"><span class="lno">17</span><h3>千川投放回报率提升技巧</h3><span class="badge">8分钟 · 1080p · 17.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 1080p · 17.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cJRCSqPkhJx2/cJRCSqPkhJx2lJfoEVynhayw" target="_blank" rel="noopener">前往官方原页观看第17讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-09" data-title="巨量千川投放攻略（4节）">
+  <summary>
+    <span class="corder">09</span>
+    <span class="ctitle">巨量千川投放攻略（4节）</span>
+    <span class="cmeta">14 节 · 1 小时 18 分 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">原系列全部为视频</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：<a href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg" target="_blank" rel="noopener">官方课程页 ↗</a> · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="巨量千川是什么 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">01</span><h3>巨量千川是什么</h3><span class="badge">7分钟 · 1080p · 10.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">7分钟 · 1080p · 10.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaUfz4" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何能开通巨量千川 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">02</span><h3>如何能开通巨量千川</h3><span class="badge">5分钟 · 1080p · 7.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 7.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaUkrY" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="如何链接巨量千川与抖音账号的绑定关系 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">03</span><h3>如何链接巨量千川与抖音账号的绑定关系</h3><span class="badge">3分钟 · 1080p · 5.7 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 5.7 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaUqj2" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川开通常见违规原因 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">04</span><h3>巨量千川开通常见违规原因</h3><span class="badge">4分钟 · 1080p · 5.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">4分钟 · 1080p · 5.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaUvbW" target="_blank" rel="noopener">前往官方原页观看第04讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川广告的底层核心 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">05</span><h3>巨量千川广告的底层核心</h3><span class="badge">5分钟 · 1080p · 8.6 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 8.6 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaV6LU" target="_blank" rel="noopener">前往官方原页观看第05讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="三大常见付费投放误区 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">06</span><h3>三大常见付费投放误区</h3><span class="badge">5分钟 · 1080p · 7.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 7.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVBCx" target="_blank" rel="noopener">前往官方原页观看第06讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="付费流量中的人货场要素 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">07</span><h3>付费流量中的人货场要素</h3><span class="badge">6分钟 · 1080p · 9.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">6分钟 · 1080p · 9.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVG5S" target="_blank" rel="noopener">前往官方原页观看第07讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川的投放模块分布 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">08</span><h3>巨量千川的投放模块分布</h3><span class="badge">5分钟 · 1080p · 7.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 7.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVRpQ" target="_blank" rel="noopener">前往官方原页观看第08讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="投放时长如何设置 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">09</span><h3>投放时长如何设置</h3><span class="badge">5分钟 · 1080p · 7.2 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 7.2 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVWgt" target="_blank" rel="noopener">前往官方原页观看第09讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="新账户如何设定出价 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">10</span><h3>新账户如何设定出价</h3><span class="badge">8分钟 · 1080p · 11.5 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 1080p · 11.5 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVbZN" target="_blank" rel="noopener">前往官方原页观看第10讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="投放速度如何设置 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">11</span><h3>投放速度如何设置</h3><span class="badge">3分钟 · 1080p · 5.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">3分钟 · 1080p · 5.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVgRr" target="_blank" rel="noopener">前往官方原页观看第11讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川极速推广版适用场景 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">12</span><h3>巨量千川极速推广版适用场景</h3><span class="badge">5分钟 · 1080p · 9.1 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">5分钟 · 1080p · 9.1 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSmzTaVrAp" target="_blank" rel="noopener">前往官方原页观看第12讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川极速推广版如何投放-直播带货篇 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">13</span><h3>巨量千川极速推广版如何投放-直播带货篇</h3><span class="badge">9分钟 · 1080p · 14.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">9分钟 · 1080p · 14.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSnANUKZEw" target="_blank" rel="noopener">前往官方原页观看第13讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="巨量千川极速推广版如何投放-短视频带货篇 巨量千川投放攻略（4节）">
+      <div class="lhead"><span class="lno">14</span><h3>巨量千川极速推广版如何投放-短视频带货篇</h3><span class="badge">7分钟 · 1080p · 11.9 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">7分钟 · 1080p · 11.9 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/course-series/cHWQL68gmvPg/cHWQL68gmvPglHWSnANUKe7R" target="_blank" rel="noopener">前往官方原页观看第14讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details><details class="course" id="course-10" data-title="单节视频">
+  <summary>
+    <span class="corder">10</span>
+    <span class="ctitle">单节视频</span>
+    <span class="cmeta">3 节 · 16 分钟 · 官方渠道在线观看</span>
+    <span class="cnote"><span class="cnote">3 个单节视频</span></span>
+    <span class="chev">⌄</span>
+  </summary>
+  <div class="cbody">
+    <div class="src">来源：单节视频入口 · 本页仅提供官方链接 · <span class="shown-count"></span></div>
+    <div class="lessons">
+    <article class="lesson" data-search="抖音电商入驻全流程（2分钟） 单节视频">
+      <div class="lhead"><span class="lno">01</span><h3>抖音电商入驻全流程（2分钟）</h3><span class="badge">2分钟 · 1080p · 14.8 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">2分钟 · 1080p · 14.8 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/video-article/vJcUKiheSr41" target="_blank" rel="noopener">前往官方原页观看第01讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="新达人必知规则 单节视频">
+      <div class="lhead"><span class="lno">02</span><h3>新达人必知规则</h3><span class="badge">8分钟 · 720p · 36.3 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">8分钟 · 720p · 36.3 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/video-article/vHttnPqXKuU7" target="_blank" rel="noopener">前往官方原页观看第02讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    <article class="lesson" data-search="优化商品搜索曝光和转化率 单节视频">
+      <div class="lhead"><span class="lno">03</span><h3>优化商品搜索曝光和转化率</h3><span class="badge">6分钟 · 1080p · 29.0 MB</span></div>
+      <div class="extvideo"><div class="exticon">▶</div><div class="extbody"><div class="exttitle">本讲在线观看 · 官方原页</div><div class="extmeta">6分钟 · 1080p · 29.0 MB · 本页不存放视频源文件</div><p>点击下方按钮前往抖音电商学习中心官方页面观看；可能需要登录，能否观看及课程内容以官方页面为准。</p><a class="extbtn" href="https://school.jinritemai.com/doudian/web/video-article/vJN7pCf3VfFQ" target="_blank" rel="noopener">前往官方原页观看第03讲 ↗</a></div></div>
+      <div class="file">来源：官方课程页 · 本页仅整理官方链接，不提供视频下载或二次分发</div>
+    </article>
+    </div>
+  </div>
+</details>
+  <p class="lead" style="font-size:12.5px;margin:20px 0 0">清单、课时、时长、文件大小与 SHA-256 见 <code>videos/manifest.json</code>；文字学习资料见 <a href="文字资料/01_进阶背诵_直播数据诊断.md" style="color:#5fd6c8">文字资料/</a>。</p>
+</main>
+<footer><div class="wrap">lsh-study-desk 在线链接版 · 课程库官方视频链接目录 · 整理于 2026-12-28 · 81 节 / 约 6 小时 11 分 · 不含 MP4 视频源文件</div></footer>
+<script>
+(function(){
+  var q=document.getElementById('q'), count=document.getElementById('count');
+  var courses=[].slice.call(document.querySelectorAll('details.course'));
+  var total=81;
+  function apply(){
+    var term=(q.value||'').trim().toLowerCase(), matched=0;
+    courses.forEach(function(c){
+      var n=0;
+      [].forEach.call(c.querySelectorAll('.lesson'), function(l){
+        var show=!term || ((l.getAttribute('data-search')||'')+' '+c.getAttribute('data-title').toLowerCase()).indexOf(term)>=0;
+        l.hidden=!show; if(show) n++;
+      });
+      c.hidden=!!term && n===0;
+      if(term) c.open=n>0;
+      c.querySelectorAll('.shown-count').forEach(function(e){e.textContent=term ? (n+' 节匹配') : '';});
+      matched+=n;
+    });
+    count.textContent=term ? ('匹配 '+matched+' / '+total+' 节') : ('共 '+total+' 节');
+  }
+  q.addEventListener('input', apply);
+  document.getElementById('openall').addEventListener('click', function(){ q.value=''; courses.forEach(function(c){c.hidden=false;c.open=true;}); apply(); });
+  document.getElementById('closeall').addEventListener('click', function(){ q.value=''; courses.forEach(function(c){c.hidden=false;c.open=false;}); apply(); });
+})();
+</script>
+</body>
+</html>
